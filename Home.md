@@ -1,3 +1,2 @@
-Welcome to the Lassie-Care wiki!
+Lassie's Care is an online platform where people can keep track of their pet statistics and ask for advice to choose the best option for their mascot. The platform provides AI service to recommend actions and products to take care of the owner's pet. The ai will also provide information on what actions to take if the situation requires a skilled professional.
 ***
-[Entrega 1](https://github.com/tomechava/Lassie-Care/wiki/Entrega1)
