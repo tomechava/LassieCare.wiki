@@ -5,9 +5,9 @@
 3. ¿Hay algún obstáculo en el camino?
 
 David Lopera
-> 1. 
-> 2. 
-> 3.
+> 1. estuvimos en la fase de ideación del proyecto.
+> 2. el modelo de dominio y los requerimientos del proyecto.
+> 3. Retomar viejos conocimientos y concretar la idea del proyecto
 Daniela Arango
 > 1. 
 > 2. 
