@@ -7,7 +7,7 @@
 David Lopera
 > 1. estuvimos en la fase de ideación del proyecto.
 > 2. el modelo de dominio y los requerimientos del proyecto.
-> 3. Retomar viejos conocimientos y concretar la idea del proyecto
+> 3. Retomar viejos conocimientos y concretar la idea del proyecto.
 Daniela Arango
 > 1. 
 > 2. 
