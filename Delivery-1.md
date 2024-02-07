@@ -4,16 +4,17 @@
 2. ¿Qué vas a hacer esta semana? 
 3. ¿Hay algún obstáculo en el camino?
 
-### David Lopera
+David Lopera
 > 1. Estuvimos en la fase de ideación del proyecto.
 > 2. El modelo de dominio y los requerimientos del proyecto.
 > 3. Retomar viejos conocimientos y concretar la idea del proyecto.
 
-### Daniela Arango
+Daniela Arango
 > 1. 
 > 2. 
 > 3.
-### Tomas Echavarria
+
+Tomas Echavarria
 > 1. La semana pasada empezamos a pensar en ideas de plataformas que utlicen IA para resolver alguna necesidad o brindar algun servicio.
 > 2. Esta semana haré el Proyect Vision, Proyect Vision Board y la estructuración de la Wiki.
 > 3. Aprender a manejar de manera correcta los formatos de texto usados en la wiki y las diferentes paginas.
