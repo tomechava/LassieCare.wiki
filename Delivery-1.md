@@ -10,9 +10,9 @@ David Lopera
 > 3. Retomar viejos conocimientos y concretar la idea del proyecto.
 
 Daniela Arango
-> 1. 
-> 2. 
-> 3.
+> 1. Durante la primer semana de trabajo empezamos a proponer ideas para nuestro proyecto y tomamos la decision de que hacer.
+> 2. Los requerimiento del proyecto
+> 3. Escribiendo los requerimientos me demore más de lo normal tratando de asegurarme de que todo el ingles fuese correcto.
 
 Tomas Echavarria
 > 1. La semana pasada empezamos a pensar en ideas de plataformas que utlicen IA para resolver alguna necesidad o brindar algun servicio.
