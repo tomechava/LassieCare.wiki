@@ -1,5 +1,7 @@
 ## Weekly 1 (Semana 2)
 
+High-Level Design: https://www.canva.com/design/DAF8xx8ihx4/qf2kTMGUDw0ed5z56Rsbwg/edit
+
 1. ¿Qué hiciste la semana pasada? 
 2. ¿Qué vas a hacer esta semana? 
 3. ¿Hay algún obstáculo en el camino?
