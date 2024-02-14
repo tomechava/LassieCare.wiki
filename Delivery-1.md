@@ -4,7 +4,7 @@
 2. ¿Qué vas a hacer esta semana? 
 3. ¿Hay algún obstáculo en el camino?
 
-David Lopera
+Rafael Palau
 > 1. Estuvimos en la fase de ideación del proyecto.
 > 2. El modelo de dominio y los requerimientos del proyecto.
 > 3. Retomar viejos conocimientos y concretar la idea del proyecto.
