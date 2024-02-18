@@ -14,13 +14,13 @@ purpose of this software is to provide a service for pet owners to efficiently m
 
 a) First, regarding the app´s software, we want to develop Lassie Care through a web-supported environment. As we advance, the consideration of a mobile adaptation may be convenient in terms of comfortability and accessibility.   
 
-Products Lassie will offer:  
+  Products Lassie will offer:  
 
-1) Documentation storage: Following the world´s digitalization trend, we consider is optimal and responsible to offer a data base in which owners of pets can store their pet´s documentation and visualize it and/or share it at any given moment. This will be useful in moments of emergency or just to keep track of your pet on a regular basis.  
+  1) Documentation storage: Following the world´s digitalization trend, we consider is optimal and responsible to offer a data base in which owners of pets can store their pet´s documentation and visualize it and/or share it at any given moment. This will be useful in moments of emergency or just to keep track of your pet on a regular basis.  
 
-2) Veterinarian advice: Through the implementation of artificial intelligence, considering that it already has access to pets' information, Lassie will be able to analyze and suggest with high accuracy what you should be doing to keep your pet at their most healthy potential. Disclaimer: Veterinarian advice from Lassie will only be available for pure bred pets.   
+  2) Veterinarian advice: Through the implementation of artificial intelligence, considering that it already has access to pets' information, Lassie will be able to analyze and suggest with high accuracy what you should be doing to keep your pet at their most healthy potential. Disclaimer: Veterinarian advice from Lassie will only be available for pure bred pets.   
 
-3) Rutinary check-ups: For the users that enjoy alarms and reminders, Lassie will offer daily notifications for you to be on point with your pet´s needs. This section includes scheduling for your walks, servings and schedule for food and water and circumstantially medication timings. This will help Lassie create more user flow.  
+  3) Rutinary check-ups: For the users that enjoy alarms and reminders, Lassie will offer daily notifications for you to be on point with your pet´s needs. This section includes scheduling for your walks, servings and schedule for food and water and circumstantially medication timings. This will help Lassie create more user flow.  
 
   
 
@@ -28,9 +28,9 @@ b) Providing features for managing pet information, documentation, and healthcar
 
 c) Lassie Care is envisioned as a holistic pet care platform that not only simplifies pet management through digital solutions but also enhances the quality of care through innovative features like AI driven advice and routine reminders. Its ultimate goal is to foster a community of well-informed and proactive pet owners ensuring pets receive the best possible care.   
 
-Benefits: Enhanced pet care management, accessibility and convenience, personalized health insights, improved routine care.  
+  Benefits: Enhanced pet care management, accessibility and convenience, personalized health insights, improved routine care.  
 
-Goals: Create a user-friendly digital environment that supports efficient pet care. Leverage in technology such as AI to provide actionable health insights, thereby reducing risks of health issues. Encourage responsible pet ownership through easy access to important documentation and reminders. Expand the app´s range by developing a future mobile version, ensuring that pet care support is always within reach for every user.   
+  Goals: Create a user-friendly digital environment that supports efficient pet care. Leverage in technology such as AI to provide actionable health insights, thereby reducing risks of health issues. Encourage responsible pet ownership through easy access to important documentation and reminders. Expand the app´s range by developing a future mobile version, ensuring that pet care support is always within reach for every user.   
 
   
 
@@ -118,45 +118,46 @@ HTTPS (Hypertext Transfer Protocol Secure): An extension of the Hypertext Transf
 
 ## 2. References 
 
-### a) Input Requirements: 
+### a) 
+Input Requirements: 
 
-* Numeric and date type inputs: 
+  * Numeric and date type inputs: 
 
-Users can manually input numeric data such as integers and decimals for collecting pet information including weight, age, height, and birth date. 
+    * Users can manually input numeric data such as integers and decimals for collecting pet information including weight, age, height, and birth date. 
 
 * File inputs: 
 
-Users can upload documents for storage and management within the software, including: 
+  * Users can upload documents for storage and management within the software, including: 
 
-Medical records 
+    * Medical records 
 
-Birth certifications 
+    * Birth certifications 
 
-Contracts 
+    * Contracts 
 
-Reports 
+    * Reports 
 
 * AI chatbot prompts: 
 
-The software will receive prompts for the AI chatbot, which will analyze them along with the pet profile information. 
+  * The software will receive prompts for the AI chatbot, which will analyze them along with the pet profile information. 
 
 Output Requirements: 
 
-File outputs: 
+* File outputs: 
 
-* Contracts: Generated for services requested and provided. 
+  * Contracts: Generated for services requested and provided. 
 
-* Document outputs: Reports summarizing the pet’s data over time. 
+  * Document outputs: Reports summarizing the pet’s data over time. 
 
 * AI chatbot outputs: 
 
-Text recommendations based on the received prompt and the analysis of pet profile information. 
+  * Text recommendations based on the received prompt and the analysis of pet profile information. 
 
  
 
 ### b) Background information: 
 
-	Lassie’s Care is a website for pet documentation management, accessible veterinary services, AI veterinary recommendations and pet data & habit tracker. The website shall comply with the legal regulations and requirements for digital contract generation between veterinary service providers and pet owner customers. As well as the legal requirements for user terms and agreements for website usage and information management. 
+  Lassie’s Care is a website for pet documentation management, accessible veterinary services, AI veterinary recommendations and pet data & habit tracker. The website shall comply with the legal regulations and requirements for digital contract generation between veterinary service providers and pet owner customers. As well as the legal requirements for user terms and agreements for website usage and information management. 
 
  
 
@@ -195,20 +196,20 @@ Text recommendations based on the received prompt and the analysis of pet profil
 
 ### d) Security Measures: 
 
-The software code and media should be packaged following industry-standard security protocols to ensure the protection of sensitive information, such as pet medical records and user data. 
+  * The software code and media should be packaged following industry-standard security protocols to ensure the protection of sensitive information, such as pet medical records and user data. 
 
-This may involve encryption of data during transmission and storage, implementation of access controls and authentication mechanisms, and regular security audits to identify and mitigate potential vulnerabilities. 
+  * This may involve encryption of data during transmission and storage, implementation of access controls and authentication mechanisms, and regular security audits to identify and mitigate potential vulnerabilities. 
 
 Export Regulations: 
 
-If the app is intended for global use, it should comply with export regulations governing the transfer of software and technology across international borders. 
+  * If the app is intended for global use, it should comply with export regulations governing the transfer of software and technology across international borders. 
 
-This may involve restrictions on the export of certain cryptographic algorithms or technologies, compliance with export control lists, and obtaining necessary licenses or authorizations for exporting the software to specific countries or regions. 
+  * This may involve restrictions on the export of certain cryptographic algorithms or technologies, compliance with export control lists, and obtaining necessary licenses or authorizations for exporting the software to specific countries or regions. 
 
 Initial Loading Instructions: 
 
-Clear instructions should be provided for users on how to install and set up the software for initial use. 
+  * Clear instructions should be provided for users on how to install and set up the software for initial use. 
 
-This may include step-by-step installation guides, system requirements, and compatibility checks to ensure a smooth and seamless installation process for users. 
+  * This may include step-by-step installation guides, system requirements, and compatibility checks to ensure a smooth and seamless installation process for users. 
 
  
