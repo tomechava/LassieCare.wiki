@@ -167,29 +167,29 @@ Text recommendations based on the received prompt and the analysis of pet profil
 ### c) 
 * Document Management: 
 
-Lassie’s Care provides a centralized platform for pet owners to store and manage important documents related to their pets, such as medical records, birth certifications, contracts, and reports. 
+  * Lassie’s Care provides a centralized platform for pet owners to store and manage important documents related to their pets, such as medical records, birth certifications, contracts, and reports. 
 
-This eliminates the need for physical storage and reduces the risk of losing important documents. 
+  * This eliminates the need for physical storage and reduces the risk of losing important documents. 
 
-Users can easily access and update their pet's documents anytime, anywhere, as long as they have internet access. 
+  * Users can easily access and update their pet's documents anytime, anywhere, as long as they have internet access. 
 
 * Accessible Veterinary Services: 
 
-The app connects pet owners with veterinary services in their area, making it easier for them to access timely care for their pets. 
+  * The app connects pet owners with veterinary services in their area, making it easier for them to access timely care for their pets. 
 
-Users can search for nearby veterinary clinics, and schedule appointments. 
+  * Users can search for nearby veterinary clinics, and schedule appointments. 
 
-This improves accessibility to veterinary care, particularly for pet owners who may face mobility issues or live in remote areas with limited access to veterinary services. 
+  * This improves accessibility to veterinary care, particularly for pet owners who may face mobility issues or live in remote areas with limited access to veterinary services. 
 
 * Instant Recommendations for Better Pet Well-being: 
 
-* * Lassie’s Care utilizes AI technology to provide instant recommendations for improving pet well-being. 
+  * Lassie’s Care utilizes AI technology to provide instant recommendations for improving pet well-being. 
 
-* * By analyzing the pet's profile information, including weight, age, medical history, and habits, the app can offer personalized recommendations for diet, exercise, preventive care, and behavior training. 
+  * By analyzing the pet's profile information, including weight, age, medical history, and habits, the app can offer personalized recommendations for diet, exercise, preventive care, and behavior training. 
 
-* * These recommendations are based on up-to-date veterinary guidelines and best practices, helping pet owners make informed decisions about their pet's health and wellness. 
+  * These recommendations are based on up-to-date veterinary guidelines and best practices, helping pet owners make informed decisions about their pet's health and wellness. 
 
-* * The instant nature of these recommendations allows pet owners to address any concerns or issues promptly, leading to better overall pet well-being and quality of life. 
+  * The instant nature of these recommendations allows pet owners to address any concerns or issues promptly, leading to better overall pet well-being and quality of life. 
 
  
 
