@@ -183,13 +183,13 @@ This improves accessibility to veterinary care, particularly for pet owners who 
 
 * Instant Recommendations for Better Pet Well-being: 
 
-Lassie’s Care utilizes AI technology to provide instant recommendations for improving pet well-being. 
+* * Lassie’s Care utilizes AI technology to provide instant recommendations for improving pet well-being. 
 
-By analyzing the pet's profile information, including weight, age, medical history, and habits, the app can offer personalized recommendations for diet, exercise, preventive care, and behavior training. 
+* * By analyzing the pet's profile information, including weight, age, medical history, and habits, the app can offer personalized recommendations for diet, exercise, preventive care, and behavior training. 
 
-These recommendations are based on up-to-date veterinary guidelines and best practices, helping pet owners make informed decisions about their pet's health and wellness. 
+* * These recommendations are based on up-to-date veterinary guidelines and best practices, helping pet owners make informed decisions about their pet's health and wellness. 
 
-The instant nature of these recommendations allows pet owners to address any concerns or issues promptly, leading to better overall pet well-being and quality of life. 
+* * The instant nature of these recommendations allows pet owners to address any concerns or issues promptly, leading to better overall pet well-being and quality of life. 
 
  
 
