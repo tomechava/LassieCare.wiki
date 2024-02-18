@@ -280,7 +280,7 @@ g. Email text format and push notifications.
 
  
 
-3.2. Functions 
+### 3.2. Functions 
 
 * FR01: If a user logs in, then they shall have access to their pet's profile and management features. 
 
@@ -330,7 +330,7 @@ g. Email text format and push notifications.
 
  
 
-3.3. Usability requirements 
+### 3.3. Usability requirements 
 
  
 
@@ -344,7 +344,7 @@ g. Email text format and push notifications.
 
 * UR05: The system shall provide an adaptive user interface that dynamically adjusts to both desktop and mobile platforms, ensuring that users can efficiently manage pet care tasks across devices with no loss in functionality or user experience.  
 
-3.4. Performance requirements 
+### 3.4. Performance requirements 
 
  
 
@@ -360,7 +360,7 @@ g. Email text format and push notifications.
 
  
 
-3.5. Logical database requirements 
+### 3.5. Logical database requirements 
 
  
 
@@ -382,7 +382,7 @@ The choice of a five-year archive policy balances between the need to maintain h
 
  
 
-3.6. Design constraints 
+### 3.6. Design constraints 
 
  
 
