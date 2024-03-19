@@ -39,6 +39,7 @@ Guidelines and examples: https://www.mockplus.com/blog/post/wireframe-mockup-pro
 In the requirements.txt file, list all required libraries that need to be installed before executing the program
 
 In the README file, include instructions for running the program, along with any necessary commands and their respective parameters.]
+
 REPOSITORY LINK: [LASSIE CARE GITHUB](https://github.com/tomechava/LassieCare)
 
 # 4. Video
