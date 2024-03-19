@@ -2,6 +2,7 @@ Lassie's Care is an online platform where people can keep track of their pet sta
 ***
 [Delivery 1](https://github.com/tomechava/Lassie-Care/wiki/Delivery-1)
 
+***
+[Delivery #2](https://github.com/tomechava/LassieCare/wiki/Delivery-%232)
 
 ***
-
