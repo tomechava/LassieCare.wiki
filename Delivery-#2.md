@@ -70,10 +70,8 @@ Video structure:
 
 # 5. Project management
 
-· Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?).
+· Weekly meetings: [https://github.com/tomechava/LassieCare/wiki/Weekly-Meetings-Delivery-%232](WEEKLY MEETINGS DELIVERY #2)
 
 · Report Sprint retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?).
 
-· Develop class assignments and add them to the wiki.
-
-· Requirements with updated status, tasks, and responsible individuals.
+· Requirement Sprints & Status: [https://github.com/users/tomechava/projects/2](BACKLOG LASSIE CARE)
