@@ -70,8 +70,8 @@ Video structure:
 
 # 5. Project management
 
-· Weekly meetings: [https://github.com/tomechava/LassieCare/wiki/Weekly-Meetings-Delivery-%232](WEEKLY MEETINGS DELIVERY #2)
+Weekly meetings: [https://github.com/tomechava/LassieCare/wiki/Weekly-Meetings-Delivery-%232](WEEKLY MEETINGS DELIVERY #2)
 
 · Report Sprint retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?).
 
-· Requirement Sprints & Status: [https://github.com/users/tomechava/projects/2](BACKLOG LASSIE CARE)
+Requirement Sprints & Status: [https://github.com/users/tomechava/projects/2](BACKLOG LASSIE CARE)
