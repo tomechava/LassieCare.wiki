@@ -9,12 +9,6 @@ Guidelines and examples: https://www.youtube.com/watch?v=o5kOHVZ08o0 https://www
 ## 1.2. Component Diagram
 ![Diagrama de componentes (1)](https://github.com/tomechava/LassieCare/assets/94269654/3c33fda0-b8fd-4e1c-a4c5-f9b17602f90a)
 
-[Create a Component Diagram that depicts the software modules and their dependency relationships. Enhance the diagram by including a general architectural overview and providing descriptions for each module. Keep in mind that the implementation view should highlight the project's integration aspects.
-
-Develop this diagram using draw.io or GenMyModel while adhering to the graphical notation rules of UML.
-
-Guidelines and examples: https://www.youtube.com/watch?v=o5kOHVZ08o0 https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-component-diagram/ https://www.uml-diagrams.org/component-diagrams.html http://agilemodeling.com/artifacts/componentDiagram.htm https://www.lucidchart.com/pages/uml-component-diagram https://codeburst.io/software-architecture-the-difference-between-architecture-and-design-7936abdd5830 https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013 https://www.oreilly.com/programming/free/files/software-architecture-patterns.pdf]
-
 ## 1.3. Data Model
 
 [Make a Relational Database Model (RDS) as a refined version of the domain model. This diagram should be designed using draw.io or GenMyModel and adhere to the graphical notation rules for RDSs.
