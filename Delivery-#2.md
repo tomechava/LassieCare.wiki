@@ -7,6 +7,7 @@
 Guidelines and examples: https://www.youtube.com/watch?v=o5kOHVZ08o0 https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-deployment-diagram/ https://www.ibm.com/support/knowledgecenter/SS8PJ7_9.5.0/com.ibm.xtools.modeler.doc/topics/cdepd.html https://creately.com/blog/diagrams/deployment-diagram-tutorial/ https://www.tutorialspoint.com/uml/uml_deployment_diagram.htm https://www.lucidchart.com/pages/uml-deployment-diagram]
 
 ## 1.2. Component Diagram
+![Diagrama de componentes (1)](https://github.com/tomechava/LassieCare/assets/94269654/3c33fda0-b8fd-4e1c-a4c5-f9b17602f90a)
 
 [Create a Component Diagram that depicts the software modules and their dependency relationships. Enhance the diagram by including a general architectural overview and providing descriptions for each module. Keep in mind that the implementation view should highlight the project's integration aspects.
 
