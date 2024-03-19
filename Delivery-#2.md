@@ -18,9 +18,7 @@ Guidelines and examples: https://www.youtube.com/watch?v=o5kOHVZ08o0 https://www
 
 [Make a Relational Database Model (RDS) as a refined version of the domain model. This diagram should be designed using draw.io or GenMyModel and adhere to the graphical notation rules for RDSs.
 
-Guidelines and examples: https://www.youtube.com/watch?v=6ey2CXVXpJ0&t=12s]
-
-DB DIAGRAM HERE: [DATA MODEL](https://dbdiagram.io/d/Lassie-care-v1-65f9fb2aae072629ce70dc09)
+DB DIAGRAM: [DATA MODEL](https://dbdiagram.io/d/Lassie-care-v1-65f9fb2aae072629ce70dc09)
 
 # 2. Mockups
 
