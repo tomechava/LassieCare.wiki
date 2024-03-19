@@ -76,4 +76,4 @@ Weekly meetings: [WEEKLY MEETINGS DELIVERY #2](https://github.com/tomechava/Lass
 
 · Report Sprint retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?).
 
-Requirement Sprints & Status: [BACKLOG LASSIE CARE](BACKLOG LASSIE CAREhttps://github.com/users/tomechava/projects/2)
+Requirement Sprints & Status: [BACKLOG LASSIE CARE](https://github.com/users/tomechava/projects/2)
