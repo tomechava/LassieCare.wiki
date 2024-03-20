@@ -4,8 +4,6 @@
 ![Captura de pantalla 2024-03-20 053232](https://github.com/tomechava/LassieCare/assets/117051411/8631c32c-4f7c-44ec-aef8-7e98a91545b2)
 [Create a Deployment Diagram that illustrates the integration of various system elements, including software, hardware, and networks, to achieve the necessary functionality. This diagram should be a refined version of the high-level design diagram. Construct the diagram using draw.io or GenMyModel, ensuring strict adherence to the graphical notation standards of UML. For each node, detail the technologies to be used, including names and, if applicable, versions of those technologies.
 
-Guidelines and examples: https://www.youtube.com/watch?v=o5kOHVZ08o0 https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-deployment-diagram/ https://www.ibm.com/support/knowledgecenter/SS8PJ7_9.5.0/com.ibm.xtools.modeler.doc/topics/cdepd.html https://creately.com/blog/diagrams/deployment-diagram-tutorial/ https://www.tutorialspoint.com/uml/uml_deployment_diagram.htm https://www.lucidchart.com/pages/uml-deployment-diagram]
-
 ## 1.2. Component Diagram
 ![Diagrama de componentes (1)](https://github.com/tomechava/LassieCare/assets/94269654/3c33fda0-b8fd-4e1c-a4c5-f9b17602f90a)
 
