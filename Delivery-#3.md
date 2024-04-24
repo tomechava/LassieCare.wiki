@@ -5,6 +5,8 @@ By: Tomas Echavarría, Daniela arango & Rafael Palau.
 
 ## 1.1 Deployment diagram:
 
+![Captura de pantalla 2024-04-24 081910](https://github.com/tomechava/LassieCare/assets/117051411/67d96f57-a688-4b8d-b50e-f9adc6de364b)
+
 [Improve your Deployment Diagram by considering the requirements of this sprint. This diagram illustrates the integration of various system elements, including software, hardware, and networks, to achieve the necessary functionality. Use draw.io, GenMyModel (or similar), ensuring strict adherence to the graphical notation standards of UML. For each node, detail the technologies to be used, including names and, if applicable, versions of those technologies. Indicate explicitly (with text or in the diagram itself) what changes were made (if any). 
 
 ## 1.2 Component diagram:
