@@ -1,6 +1,6 @@
-1.¿Qué hiciste la semana pasada?
-2.¿Qué vas a hacer esta semana?
-3.¿Hay algún obstáculo en el camino?
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Hay algún obstáculo en el camino?
 
 ## Semana 2
 Rafael Palau
