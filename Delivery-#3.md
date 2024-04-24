@@ -56,7 +56,7 @@ Link: https://github.com/users/tomechava/projects/2/views/1
 
 ## 5.2 Weekly meeting:
 
-[WEEKLY MEETINGS DELIVERY #2](https://github.com/tomechava/LassieCare/wiki/Weekly-Meetings-Delivery-%232)
+[https://github.com/tomechava/LassieCare/wiki/Weekly-Meetings-Delivery-%233](Weekly Meetings #3)
 
 [Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be recorded. Follow-up activities with project managers should be participated in and recorded]. 
 
