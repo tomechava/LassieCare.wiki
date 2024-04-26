@@ -1,4 +1,4 @@
-FR01: If a user logs in, then they shall have access to their pet's profile and management features. (Access to app features and functionalities) 
+FR01: If a user logs in, then they shall have access to their pet's profile and management features. (Access to app features and functionalities)
 Change: 
 *** 
 FR02: The system shall enable users to (view) add, update, and delete pet profiles including information such as pet's name, breed, age, and medical history.
