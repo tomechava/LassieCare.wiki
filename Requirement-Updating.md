@@ -1,8 +1,8 @@
-FR01: If a user logs in, then they shall have access to their pet's profile and management features. (Access to app features and functionalities)
+FR01: If a user logs in, then they shall have access to their pet's profile and management features.
 
 Change: 
 *** 
-FR02: The system shall enable users to (view) add, update, and delete pet profiles including information such as pet's name, breed, age, and medical history.
+FR02: The system shall enable users to add, update, and delete pet profiles including information such as pet's name, breed, age, and medical history.
 
 Change: 
 *** 
@@ -18,7 +18,7 @@ FR05: The system shall implement an AI algorithm to analyze pet information and 
 
 Change: 
 *** 
-FR06: The system shall offer daily, personalized pet care reminders (e.g., feeding, medication, exercise) based on the pet's profile. (Reminder to walk out your pet)
+FR06: The system shall offer daily, personalized pet care reminders (e.g., feeding, medication, exercise) based on the pet's profile.
 
 Change: 
 *** 
@@ -34,7 +34,7 @@ FR08: The system shall provide a scheduling feature for vet appointments, integr
 
 Change: 
 *** 
-The system should recommend scheduling regular check-ups with a veterinarian based on the pet's age and medical history. (AI prompt)
+The system should recommend scheduling regular check-ups with a veterinarian based on the pet's age and medical history.
 
 Change: 
 *** 
@@ -50,7 +50,7 @@ FR11: The system shall generate reports summarizing the pet’s health trends ov
 
 Change: 
 *** 
-FR12: The system shall allow users to access veterinary advice within the platform, categorized by common pet health issues. (AI prompt)
+FR12: The system shall allow users to access veterinary advice within the platform, categorized by common pet health issues.
 
 Change: 
 *** 
@@ -58,7 +58,7 @@ The system must accurately track and display the last time each pet's informatio
 
 Change: 
 *** 
-FR13: The system shall ensure all user data is encrypted and stored securely to protect privacy and confidentiality. (Password, etc...)
+FR13: The system shall ensure all user data is encrypted and stored securely to protect privacy and confidentiality.
 
 Change: 
 *** 
