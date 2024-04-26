@@ -2,9 +2,10 @@ FR01: If a user logs in, then they shall have access to their pet's profile and 
 
 Change: 
 FR01: If a user logs in, then they shall have access to app features and functionalities.
-TS01: User table (Done)
-TS02: Registration & Login form (Done)
-TS03: Authentication & Authorization (Done)
+
+* TS01: User table (Done)
+* TS02: Registration & Login form (Done)
+* TS03: Authentication & Authorization (Done)
 *** 
 FR02: The system shall enable users to add, update, and delete pet profiles including information such as pet's name, breed, age, and medical history.
 
