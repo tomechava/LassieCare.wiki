@@ -3,13 +3,19 @@ FR01: If a user logs in, then they shall have access to their pet's profile and 
 Change: 
 FR01: If a user logs in, then they shall have access to app features and functionalities.
 
-* TS01: User table (Done)
-* TS02: Registration & Login form (Done)
-* TS03: Authentication & Authorization (Done)
+* TS01: User table
+* TS02: Registration & Login form
+* TS03: Authentication & Authorization
 *** 
 FR02: The system shall enable users to add, update, and delete pet profiles including information such as pet's name, breed, age, and medical history.
 
 Change: 
+FR02: The system shall enable users to view, add, update, and delete pet profiles including information such as pet's name, breed, age, and medical history. 
+
+* TS01: Pet database (In progress): Campo raza y revisar campos 
+* TS02: View pet: DB query, front end view
+* TS02: Edit pet: DB query, front end view, information update form
+* TS02: Add pet: DB query, front end view, information upload form
 *** 
 FR03: The system shall provide a feature for users to upload and store pet health documents in a secure, digital format.
 
