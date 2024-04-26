@@ -1,3 +1,46 @@
+# UPDATED REQUIREMENT LIST:
+
+FR01: If a user logs in, then they shall have access to app features and functionalities.
+* TS01: User table (Done)
+* TS02: Registration & Login form (Done)
+* TS03: Authentication & Authorization (Done)
+
+FR02: The system shall enable users to view, add, update, and delete pet profiles including information such as pet's name, breed, age, and medical history. 
+* TS01: Pet database (In progress): Campo raza y revisar campos 
+* TS02: View pet: DB query, front end view
+* TS03: Edit pet: DB query, front end view, information update form
+* TS04: Add pet: DB query, front end view, information upload form
+
+FR03: The system shall provide a feature for users to upload and store pet health documents in a secure, digital format. 
+
+FR04: The system shall offer daily pet care Reminder to walk out the pet.
+* TS01: DB table: fk_id_pet, date, time, count
+* TS02: view, query, form
+* TS03: Reminders: CRON jobs
+
+FR05: The system shall enable users to receive notifications for pet care reminders via email. (Depends on FR04)
+
+FR06: The system shall allow users to access veterinary advice within the platform, categorized by common pet health issues. (AI prompt) 
+* TS01: API integration (Done)
+* TS02: Create Prompt (In progress)
+* TS03: DB data integration with prompt
+
+FR07:The system must notify the user if the pet's information has not been updated in the past 30 days.
+
+FR08: The system shall ensure all user data is encrypted and stored securely to protect privacy and confidentiality. (Password, etc...) 
+
+FR09: The system shall support data export functionality, allowing users to download their pet’s documents and health reports.  
+
+FR10: The system shall include a feedback mechanism for users to submit suggestions or report issues with the software. 
+* TS01: Create feedback DB table
+* TS02: Send feedback form
+
+FR11: The system shall be accessible from various web browsers and devices, ensuring responsive design for mobile users. 
+
+
+***
+# MODIFICATIONS
+***
 FR01: If a user logs in, then they shall have access to their pet's profile and management features.
 
 Change: 
@@ -154,41 +197,3 @@ Change:
 
 DELETED
 *** 
-# CONCLUSIVE REQUIREMENT LIST:
-
-FR01: If a user logs in, then they shall have access to app features and functionalities.
-* TS01: User table (Done)
-* TS02: Registration & Login form (Done)
-* TS03: Authentication & Authorization (Done)
-
-FR02: The system shall enable users to view, add, update, and delete pet profiles including information such as pet's name, breed, age, and medical history. 
-* TS01: Pet database (In progress): Campo raza y revisar campos 
-* TS02: View pet: DB query, front end view
-* TS03: Edit pet: DB query, front end view, information update form
-* TS04: Add pet: DB query, front end view, information upload form
-
-FR03: The system shall provide a feature for users to upload and store pet health documents in a secure, digital format. 
-
-FR04: The system shall offer daily pet care Reminder to walk out the pet.
-* TS01: DB table: fk_id_pet, date, time, count
-* TS02: view, query, form
-* TS03: Reminders: CRON jobs
-
-FR05: The system shall enable users to receive notifications for pet care reminders via email. (Depends on FR04)
-
-FR06: The system shall allow users to access veterinary advice within the platform, categorized by common pet health issues. (AI prompt) 
-* TS01: API integration (Done)
-* TS02: Create Prompt (In progress)
-* TS03: DB data integration with prompt
-
-The system must notify the user if the pet's information has not been updated in the past 30 days.
-
-FR07: The system shall ensure all user data is encrypted and stored securely to protect privacy and confidentiality. (Password, etc...) 
-
-FR08: The system shall support data export functionality, allowing users to download their pet’s documents and health reports.  
-
-FR09: The system shall include a feedback mechanism for users to submit suggestions or report issues with the software. 
-* TS01: Create feedback DB table
-* TS02: Send feedback form
-
-FR10: The system shall be accessible from various web browsers and devices, ensuring responsive design for mobile users. 
