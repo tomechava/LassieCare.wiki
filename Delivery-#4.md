@@ -69,7 +69,7 @@ Length of the video: Between 00:04:00 and 00:05:00 minutes.
 
 Video structure:
 
-* 1. Pitch, presented by ONE of the members [00:01:00 minutes].
+1. Pitch, presented by ONE of the members [00:01:00 minutes].
 
 · Team members
 
@@ -79,9 +79,9 @@ Video structure:
 
 · Solution
 
-* 3. Evidence of the application's operation, highlighting the most important functionalities [00:03:00 minutes].
+2. Evidence of the application's operation, highlighting the most important functionalities [00:03:00 minutes].
 
-* 4. Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].
+3. Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].
 
 8. Project Management
 
@@ -99,9 +99,9 @@ Video structure:
 
 ## 9. Sprint Review
 
-* 1. Pitch from a single team member.
+1. Pitch from a single team member.
 
-* 2. Demo of functionality by member, they must be the most representative of the problem. Deployed application.
+2. Demo of functionality by member, they must be the most representative of the problem. Deployed application.
 
 Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.
 
