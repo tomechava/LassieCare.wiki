@@ -36,13 +36,7 @@ Comment / Observation Possible improvement action Improvement implementation (Ye
 
 ## 6. Repository
 
-[In GitHub or AzureDevOps should be the repository with the commits of each of the members. In addition, each commit must have descriptive and clear comments (indicating which requirement is being developed).
-
-In the README file indicate:
-
-- The libraries that must be installed before running the program. The commands (with their respective parameters, if required) to install the libraries.
-
-- The commands (with their respective parameters, if required) to run the program.]
+[LASSIE CARE GITHUB](https://github.com/tomechava/LassieCare)
 
 ## 7. Video
 
