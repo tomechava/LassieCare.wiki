@@ -8,17 +8,7 @@ Requirement identifier - Requirement - Developed (Yes / No)
 
 ## 2. Infographic
 
-Make an Infographic of the Product/Service, which should contain the following parts:
-
-* 1. Product Name
-
-* 2. Authors + University
-
-* 3. Problem it solves
-
-* 4. Product description
-
-* 5. Innovation, Differentiators, Product Benefits
+![LASSIECARE PRODUCT INFOGRAPHIC](https://github.com/tomechava/LassieCare/assets/123388920/2939c535-5b71-4036-a7c5-889ae95adcdd)
 
 ## 3. System design
 
