@@ -1,10 +1,5 @@
 # Deliverable 4: PMV + Documentation
 
-### Create GitHub Wiki entry (NOT an attachment) with the items requested in this template.
-
-### All notes containing explanations and examples for filling out the template should be deleted and replaced by the project information.
-
-
 ## 1. Project requirements
 
 [List all functional requirements from Deliverable 1 and indicate which were developed and which were not. If new requirements were defined in the project's development, add them to this table as well. The requirements must be written in the correct format.]
@@ -87,7 +82,7 @@ Video structure:
 
 ### 8.1. Backlog
 
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.]
+[Backlog](https://github.com/users/tomechava/projects/2)
 
 ### 8.2. Weekly Meetings
 
