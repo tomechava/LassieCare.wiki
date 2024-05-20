@@ -1,7 +1,7 @@
 # Deliverable #1: Project definition and Software Requirements Specification 
 ### [High-Level Design](https://www.canva.com/design/DAF8xx8ihx4/qf2kTMGUDw0ed5z56Rsbwg/edit)
 
-### [Weeklys Delivery 1](https://github.com/tomechava/Lassie-Care/wiki/Weeklys-Delivery-1)
+### [Weeklys Delivery 1](https://github.com/tomechava/LassieCare/wiki/Weekly-Meetings-Delivery-%231)
 
 ***
 ## Introduction 
