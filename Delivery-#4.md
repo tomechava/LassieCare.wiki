@@ -138,6 +138,11 @@
     <td class="tg-0pky">Send feedback form</td>
     <td class="tg-0pky">No</td>
   </tr>
+  <tr>
+    <td class="tg-0pky">FR11</td>
+    <td class="tg-0pky">The system shall be accessible from various web browsers and devices, ensuring responsive design for mobile users.</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
 </tbody>
 </table>
 
