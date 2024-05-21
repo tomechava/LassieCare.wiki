@@ -157,7 +157,8 @@
 
 ### 3.2. Implementation View
 
-[Make a Component Diagram representing the software modules and their dependency relationships. The diagram must represent all functional requirements. This diagram must be made in a CASE tool and respect the rules of the graphical notation of UML.]
+![Diagrama de componentes (2)](https://github.com/tomechava/LassieCare/assets/94269654/9483b85e-728e-4e99-b8de-471b615e6989)
+
 
 ### 3.3. Data Model
 
