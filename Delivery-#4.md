@@ -172,7 +172,13 @@ Comment / Observation Possible improvement action Improvement implementation (Ye
 
 ## 5. Future work
 
-[Indicate what additional functionalities could be included in the future in the proposed solution.]
+In a future scene the platform could entirely analyze the medical history of a pet and provide proper feedback in a more accurate manner by knowing more information.
+
+The platform could also provide notifications or reminders for the pet owner to recall the daily needs of the mascot.
+
+The platform could display a graph with different statistics and/or the past information about the care given and pet information.
+
+The platform could have an emergency button to contact your nearest veterinary assistance provider.
 
 ## 6. Repository
 
