@@ -83,77 +83,79 @@
     <td class="tg-0pky">Reminders: CRON jobs</td>
     <td class="tg-0pky">No</td>
   </tr>
+  <style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}
+.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}
+</style>
+<table class="tg">
+<thead>
   <tr>
-    <td class="tg-0pky"><span style="font-weight:bold">FR01</span></td>
-    <td class="tg-0pky">If a user logs in, then they shall have access to app features and functionalities.</td>
+    <th class="tg-c3ow">Requirement<br>identifier</th>
+    <th class="tg-0pky">Requirement</th>
+    <th class="tg-0pky">Developed</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">FR05</td>
+    <td class="tg-0pky">The system shall enable users to receive notifications for pet care reminders via email.</td>
+    <td class="tg-0pky">No</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FR06</td>
+    <td class="tg-0pky">The system shall allow users to access veterinary advice within the platform, categorized by common pet health issues. (AI prompt)</td>
     <td class="tg-0pky">Yes</td>
   </tr>
   <tr>
     <td class="tg-0pky">TS01</td>
-    <td class="tg-0pky">User table</td>
+    <td class="tg-0pky">API integration</td>
     <td class="tg-0pky">Yes</td>
   </tr>
   <tr>
     <td class="tg-0pky">TS02</td>
-    <td class="tg-0pky">Registration &amp; Login form</td>
+    <td class="tg-0pky">Create Prompt</td>
     <td class="tg-0pky">Yes</td>
   </tr>
   <tr>
     <td class="tg-0pky">TS03</td>
-    <td class="tg-0pky">Authentication &amp; Authorization</td>
+    <td class="tg-0pky">DB data integration with prompt</td>
     <td class="tg-0pky">Yes</td>
   </tr>
   <tr>
-    <td class="tg-0pky"><span style="font-weight:bold">FR02</span></td>
-    <td class="tg-0pky">The system shall enable users to view, add, update, and delete<br> pet profiles including information such as pet's name, breed, age, and medical history.</td>
+    <td class="tg-0pky">FR07</td>
+    <td class="tg-0pky">The system must notify the user if the pet's information has not been updated in the past 30 days.</td>
+    <td class="tg-0pky">No</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FR08</td>
+    <td class="tg-0pky">The system shall ensure all user data is encrypted and stored securely to protect privacy and confidentiality.</td>
     <td class="tg-0pky">Yes</td>
   </tr>
   <tr>
-    <td class="tg-0pky">TS01</td>
-    <td class="tg-0pky">Pet database</td>
+    <td class="tg-0pky">FR09</td>
+    <td class="tg-0pky">The system shall support data export functionality, allowing users to download their pet’s documents and health reports.</td>
     <td class="tg-0pky">Yes</td>
   </tr>
   <tr>
-    <td class="tg-0pky">TS02</td>
-    <td class="tg-0pky">View pet: DB query, front end view</td>
-    <td class="tg-0pky">Yes</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">TS03</td>
-    <td class="tg-0pky">Edit pet: DB query, front end view, information update form</td>
-    <td class="tg-0pky">Yes</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">TS04</td>
-    <td class="tg-0pky">Add pet: DB query, front end view, information upload form</td>
-    <td class="tg-0pky">Yes</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky"><span style="font-weight:bold">FR03</span></td>
-    <td class="tg-0pky">The system shall provide a feature for users to upload and store pet health documents in a secure,<br> digital format.</td>
-    <td class="tg-0pky">Yes</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky"><span style="font-weight:bold">FR04</span></td>
-    <td class="tg-0pky">The system shall offer daily pet care Reminder to walk out the pet.</td>
+    <td class="tg-0pky">FR10</td>
+    <td class="tg-0pky">The system shall include a feedback mechanism for users to submit suggestions or report issues with the software.</td>
     <td class="tg-0pky">No</td>
   </tr>
   <tr>
     <td class="tg-0pky">TS01</td>
-    <td class="tg-0pky">DB table</td>
-    <td class="tg-0pky">Si</td>
+    <td class="tg-0pky">Create feedback DB table</td>
+    <td class="tg-0pky">No</td>
   </tr>
   <tr>
     <td class="tg-0pky">TS02</td>
-    <td class="tg-0pky">View, query, form</td>
-    <td class="tg-0pky">Si</td>
-  </tr>
-  <tr>
-    <td class="tg-0pky">TS03</td>
-    <td class="tg-0pky">Reminders: CRON jobs</td>
+    <td class="tg-0pky">Send feedback form</td>
     <td class="tg-0pky">No</td>
   </tr>
-</tbody>
 </tbody>
 </table>
 
