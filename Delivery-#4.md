@@ -162,7 +162,7 @@
 
 ### 3.3. Data Model
 
-[Present the Data Model of your product. A data model shows the logical structure of the data, including the relationships between them, how they are stored and how they are accessed. All this corresponds to the management of information in a permanent way (persistence). It is suggested to make a standardized relational model.].
+[DATA MODEL](https://dbdiagram.io/d/Lassie-care-v1-65f9fb2aae072629ce70dc09)
 
 ## 4. Usability analysis
 
