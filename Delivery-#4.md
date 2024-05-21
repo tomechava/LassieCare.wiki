@@ -4,7 +4,96 @@
 
 [List all functional requirements from Deliverable 1 and indicate which were developed and which were not. If new requirements were defined in the project's development, add them to this table as well. The requirements must be written in the correct format.]
 
-Requirement identifier - Requirement - Developed (Yes / No)
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}
+.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}
+</style>
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-c3ow">Requirement<br>identifier</th>
+    <th class="tg-0pky">Requirement</th>
+    <th class="tg-0pky">Developed</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">*FR01*</td>
+    <td class="tg-0pky">If a user logs in, then they shall have access to app features and functionalities.</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS01</td>
+    <td class="tg-0pky">User table</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS02</td>
+    <td class="tg-0pky">Registration &amp; Login form</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS03</td>
+    <td class="tg-0pky">Authentication &amp; Authorization</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">*FR02*</td>
+    <td class="tg-0pky">The system shall enable users to view, add, update, and delete<br> pet profiles including information such as pet's name, breed, age, and medical history.</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS01</td>
+    <td class="tg-0pky">Pet database</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS02</td>
+    <td class="tg-0pky">View pet: DB query, front end view</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS03</td>
+    <td class="tg-0pky">Edit pet: DB query, front end view, information update form</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS04</td>
+    <td class="tg-0pky">Add pet: DB query, front end view, information upload form</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FR03</td>
+    <td class="tg-0pky">The system shall provide a feature for users to upload and store pet health documents in a secure,<br> digital format.</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FR04</td>
+    <td class="tg-0pky">The system shall offer daily pet care Reminder to walk out the pet.</td>
+    <td class="tg-0pky">No</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS01</td>
+    <td class="tg-0pky">DB table</td>
+    <td class="tg-0pky">Si</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS02</td>
+    <td class="tg-0pky">View, query, form</td>
+    <td class="tg-0pky">Si</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS03</td>
+    <td class="tg-0pky">Reminders: CRON jobs</td>
+    <td class="tg-0pky"></td>
+  </tr>
+</tbody>
+</table>
 
 ## 2. Infographic
 
