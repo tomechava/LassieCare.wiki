@@ -14,7 +14,7 @@
 </thead>
 <tbody>
   <tr>
-    <td class="tg-0pky"><span style="font-weight:bold">FR01</span></td>
+    <td class="tg-0pky"><span style="font-weight:bold">**FR01**</span></td>
     <td class="tg-0pky">If a user logs in, then they shall have access to app features and functionalities.</td>
     <td class="tg-0pky">Yes</td>
   </tr>
@@ -34,7 +34,7 @@
     <td class="tg-0pky">Yes</td>
   </tr>
   <tr>
-    <td class="tg-0pky"><span style="font-weight:bold">FR02</span></td>
+    <td class="tg-0pky"><span style="font-weight:bold">**FR02**</span></td>
     <td class="tg-0pky">The system shall enable users to view, add, update, and delete<br> pet profiles including information such as pet's name, breed, age, and medical history.</td>
     <td class="tg-0pky">Yes</td>
   </tr>
@@ -59,12 +59,12 @@
     <td class="tg-0pky">Yes</td>
   </tr>
   <tr>
-    <td class="tg-0pky"><span style="font-weight:bold">FR03</span></td>
+    <td class="tg-0pky"><span style="font-weight:bold">**FR03**</span></td>
     <td class="tg-0pky">The system shall provide a feature for users to upload and store pet health documents in a secure,<br> digital format.</td>
     <td class="tg-0pky">Yes</td>
   </tr>
   <tr>
-    <td class="tg-0pky"><span style="font-weight:bold">FR04</span></td>
+    <td class="tg-0pky"><span style="font-weight:bold">**FR04**</span></td>
     <td class="tg-0pky">The system shall offer daily pet care Reminder to walk out the pet.</td>
     <td class="tg-0pky">No</td>
   </tr>
