@@ -82,8 +82,6 @@
     <td class="tg-0pky">TS03</td>
     <td class="tg-0pky">Reminders: CRON jobs</td>
     <td class="tg-0pky">No</td>
-<table class="tg">
-<thead>
   </tr>
   <tr>
     <td class="tg-0pky">FR05</td>
