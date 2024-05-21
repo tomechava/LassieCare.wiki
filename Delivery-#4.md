@@ -153,7 +153,7 @@
 
 ### 3.1. Deployment View
 
-[Make a Deployment Diagram illustrating how the different elements of the system (physical product, software, hardware, networks) are integrated to provide the required functionality. The diagram should show the selected architecture. Include the technologies to be used, including names and, if applicable, versions of those technologies. This diagram must be made in a CASE tool and respect the rules of the graphical notation of UML.]
+![WhatsApp Image 2024-05-21 at 2 33 47 PM](https://github.com/tomechava/LassieCare/assets/94269654/56052bb6-39f9-41ba-b52e-0f28625e45f3)
 
 ### 3.2. Implementation View
 
