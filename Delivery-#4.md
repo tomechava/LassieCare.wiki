@@ -170,39 +170,38 @@
 <thead>
   <tr>
     <th class="tg-c3ow">Comment / Observation</th>
-    <th class="tg-0lax">Possible improvement action</th>
-    <th class="tg-0lax">Improvement <br>implementation</th>
+    <th class="tg-0pky">Possible improvement action</th>
+    <th class="tg-0pky">Improvement <br>implementation</th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td class="tg-0lax">Recibir recordatorios por correo electrónico<br> sería muy útil para recordar la rutina de las mascotas.</td>
-    <td class="tg-0lax">Implementar la función de notificación por correo electrónico <br>para los recordatorios de cuidado de mascotas.</td>
-    <td class="tg-0lax">No</td>
+    <td class="tg-0pky">Recibir recordatorios por correo electrónico sería muy útil para recordar la rutina de las mascotas.</td>
+    <td class="tg-0pky">Implementar la función de notificación por correo electrónico para los recordatorios de cuidado de mascotas.</td>
+    <td class="tg-0pky">No</td>
   </tr>
   <tr>
-    <td class="tg-0lax">Los consejos de la IA sobre problemas de salud de las<br> mascotas son muy informativos y fáciles de acceder.</td>
-    <td class="tg-c72i">No se requiere ninguna mejora.</td>
-    <td class="tg-0lax">N/A</td>
+    <td class="tg-0pky">Los consejos de la IA sobre problemas de salud de las mascotas son muy informativos y fáciles de acceder.</td>
+    <td class="tg-9yz3">No se requiere ninguna mejora.</td>
+    <td class="tg-0pky">N/A</td>
   </tr>
   <tr>
-    <td class="tg-0lax">Sería bueno tener un resumen en el tablero de las<br> estadísticas de mi mascota y recordatorios.</td>
-    <td class="tg-0lax">Crear un tablero que proporcione una vista rápida de las estadísticas<br> de la mascota y los próximos recordatorios.</td>
-    <td class="tg-0lax">No</td>
+    <td class="tg-0pky">Sería bueno tener un resumen en el tablero de las estadísticas de mi mascota y recordatorios.</td>
+    <td class="tg-0pky">Crear un tablero que proporcione una vista rápida de las estadísticas de la mascota y los próximos recordatorios.</td>
+    <td class="tg-0pky">No</td>
   </tr>
   <tr>
-    <td class="tg-0lax">Podría ser útil poder exportar todos los datos de mí<br> mascota en un archivo único para mi veterinario.</td>
-    <td class="tg-0lax">Implementar una opción para exportar todos los datos de la mascota<br> en un solo archivo.</td>
-    <td class="tg-0lax">No</td>
+    <td class="tg-0pky">Podría ser útil poder exportar todos los datos de mí mascota en un archivo único para mi veterinario.</td>
+    <td class="tg-0pky">Implementar una opción para exportar todos los datos de la mascota en un solo archivo.</td>
+    <td class="tg-0pky">No</td>
   </tr>
   <tr>
-    <td class="tg-0lax">El proceso de inicio de sesión fue fácil, pero la página <br>de inicio podría tener más utilidad</td>
-    <td class="tg-0lax">Mejorar el diseño de la página de inicio para que las opciones principales<br> sean más visibles.</td>
-    <td class="tg-0lax">No</td>
+    <td class="tg-0pky">El proceso de inicio de sesión fue fácil, pero la página de inicio podría tener más utilidad</td>
+    <td class="tg-0pky">Mejorar el diseño de la página de inicio para que las opciones principales sean más visibles.</td>
+    <td class="tg-0pky">No</td>
   </tr>
 </tbody>
 </table>
-
 ## 5. Future work
 
 In a future scene the platform could entirely analyze the medical history of a pet and provide proper feedback in a more accurate manner by knowing more information.
