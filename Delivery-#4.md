@@ -166,9 +166,72 @@
 
 ## 4. Usability analysis
 
-[Perform a usability analysis of the solution. Capture information of users interacting with the solution and fill in the following table.]
-
-Comment / Observation Possible improvement action Improvement implementation (Yes / No)
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-c3ow">Requirement<br>identifier</th>
+    <th class="tg-0pky">Requirement</th>
+    <th class="tg-0pky">Developed</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">FR05</td>
+    <td class="tg-0pky">The system shall enable users to receive notifications for pet care reminders via email.</td>
+    <td class="tg-0pky">No</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FR06</td>
+    <td class="tg-0pky">The system shall allow users to access veterinary advice within the platform, categorized by common pet health issues. (AI prompt)</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS01</td>
+    <td class="tg-0pky">API integration</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS02</td>
+    <td class="tg-0pky">Create Prompt</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS03</td>
+    <td class="tg-0pky">DB data integration with prompt</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FR07</td>
+    <td class="tg-0pky">The system must notify the user if the pet's information has not been updated in the past 30 days.</td>
+    <td class="tg-0pky">No</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FR08</td>
+    <td class="tg-0pky">The system shall ensure all user data is encrypted and stored securely to protect privacy and confidentiality.</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FR09</td>
+    <td class="tg-0pky">The system shall support data export functionality, allowing users to download their pet’s documents and health reports.</td>
+    <td class="tg-0pky">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FR10</td>
+    <td class="tg-0pky">The system shall include a feedback mechanism for users to submit suggestions or report issues with the software.</td>
+    <td class="tg-0pky">No</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS01</td>
+    <td class="tg-0pky">Create feedback DB table</td>
+    <td class="tg-0pky">No</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TS02</td>
+    <td class="tg-0pky">Send feedback form</td>
+    <td class="tg-0pky">No</td>
+  </tr>
+</tbody>
+</table>
 
 ## 5. Future work
 
